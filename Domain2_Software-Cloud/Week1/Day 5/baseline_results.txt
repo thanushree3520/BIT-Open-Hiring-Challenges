@@ -1,0 +1,31 @@
+Domain: Software and Cloud
+Challenge: HackWithInfy
+Week: 1
+
+Day 1:
+Completed two Python programming problems:
+1. Largest among three numbers.
+2. Palindrome number checking.
+
+Day 2:
+Verified Python, pip and Git installations.
+Created and executed a Hello World program.
+
+Day 3:
+Completed five Python programs covering:
+1. Student details.
+2. Arithmetic operations.
+3. Data types.
+4. Celsius to Fahrenheit conversion.
+5. Simple Interest.
+
+Day 4:
+Completed five Python programs covering:
+1. Grade calculator.
+2. Electricity bill calculator.
+3. Sum of even numbers.
+4. Reverse a number.
+5. Multiplication table.
+
+Tools Used:
+Python, VS Code, Git and GitHub.

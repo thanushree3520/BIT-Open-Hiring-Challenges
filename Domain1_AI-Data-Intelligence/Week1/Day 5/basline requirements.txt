@@ -1,0 +1,49 @@
+# DOMAIN 1 – BASELINE RESULTS
+
+**Challenge:** Google Cloud AI Hackathon  
+**Week:** 1  
+**Domain:** AI & Data Intelligence
+
+## 1. Programming Activities
+
+- Day 1: Python baseline assessment – 2 programs completed.
+- Day 2: Python, pip, Jupyter Notebook and Git setup.
+- Day 3: Python fundamentals – variables, data types, input/output and calculations.
+- Day 4: Conditional statements and loops – 5 programs completed.
+
+## 2. Tools Used
+
+1. Python
+2. Python IDLE
+3. Jupyter Notebook
+4. Git
+5. GitHub
+
+## 3. Topics Learned
+
+- Variables and data types
+- User input and output
+- Arithmetic operators
+- Conditional statements
+- For and while loops
+- Basic problem-solving
+
+## 4. Challenges Faced
+
+- Installing and configuring Jupyter Notebook.
+- Resolving the Jupyter dashboard connection error.
+- Installing and configuring Git.
+
+## 5. Learning Outcomes
+
+- Improved basic Python programming skills.
+- Understood conditional statements and looping.
+- Learned to use Jupyter Notebook.
+- Gained basic knowledge of Git configuration.
+
+## 6. Next Week Plans
+
+1. Practise more Python programming problems.
+2. Improve logical thinking and problem-solving.
+3. Learn basic data analysis concepts.
+4. Continue developing programming skills.

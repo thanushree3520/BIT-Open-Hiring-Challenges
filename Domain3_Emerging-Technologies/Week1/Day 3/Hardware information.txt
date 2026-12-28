@@ -1,0 +1,29 @@
+HARDWARE AND OPERATING SYSTEM INFORMATION
+
+1. PROCESSOR
+The processor is the brain of the computer.
+It executes instructions and performs calculations.
+
+2. RAM
+RAM stands for Random Access Memory.
+It temporarily stores data while programs are running.
+
+3. HARD DISK
+A hard disk stores files, applications and operating system data.
+It provides long-term storage.
+
+4. OPERATING SYSTEM
+An operating system manages computer hardware and software.
+Examples: Windows, Linux and macOS.
+
+5. INPUT DEVICES
+Input devices are used to enter data into a computer.
+Examples: Keyboard, mouse and scanner.
+
+6. OUTPUT DEVICES
+Output devices display or produce processed information.
+Examples: Monitor, printer and speakers.
+
+7. SYSTEM INFORMATION
+System information helps us understand the hardware
+and software configuration of a computer.

@@ -1,0 +1,33 @@
+DOMAIN 3 - EMERGING TECHNOLOGIES
+WEEK 1 BASELINE RESULTS
+
+1. HARDWARE KNOWLEDGE
+Understood the basic components of a computer.
+Learned about processor, RAM and storage devices.
+
+2. SOFTWARE KNOWLEDGE
+Understood the difference between hardware and software.
+Learned about operating systems and their functions.
+
+3. COMMAND-LINE KNOWLEDGE
+Practised CMD commands such as cd, dir, mkdir and tree.
+Learned how to create, copy, move and search files.
+
+4. FILE MANAGEMENT
+Successfully created folders and text files.
+Practised copying, moving and renaming files.
+
+5. CYBERSECURITY AWARENESS
+Learned basic cybersecurity practices.
+Understood the importance of passwords and safe downloads.
+
+6. TOOLS USED
+Operating System: Windows
+Programming Language: Python
+Version Control: Git
+Command Line: Windows CMD
+Code Editor: Visual Studio Code
+
+OVERALL RESULT:
+Successfully completed the Week 1 foundational activities
+for Domain 3 - Emerging Technologies.

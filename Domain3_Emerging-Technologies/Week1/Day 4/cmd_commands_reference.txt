@@ -1,0 +1,46 @@
+CMD COMMANDS REFERENCE
+
+1. cd
+Displays the current directory.
+
+2. dir
+Lists files and folders.
+
+3. mkdir
+Creates a new directory.
+
+4. cd foldername
+Enters a specified folder.
+
+5. cd ..
+Moves to the parent directory.
+
+6. tree
+Displays the folder structure.
+
+7. cls
+Clears the command prompt screen.
+
+8. copy
+Copies files from one location to another.
+
+9. move
+Moves files from one location to another.
+
+10. ren
+Renames a file or folder.
+
+11. del
+Deletes a file.
+
+12. rmdir
+Removes a directory.
+
+13. type
+Displays the contents of a text file.
+
+14. findstr
+Searches for specific text inside files.
+
+15. where
+Searches for the location of files.

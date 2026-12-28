@@ -1,0 +1,29 @@
+DOMAIN 3 - EMERGING TECHNOLOGIES
+WEEK 1 PROJECT LOG
+
+DAY 1 - BASELINE ASSESSMENT
+Completed basic questions about hardware, software,
+operating systems, RAM, IoT and cybersecurity.
+
+DAY 2 - TOOL SETUP AND LAB SAFETY
+Verified system information, Python and Git.
+Created a system information Python program.
+Documented lab safety and cybersecurity rules.
+
+DAY 3 - HARDWARE AND FILE BASICS
+Learned about processor, RAM, storage and operating systems.
+Practised file creation, copying and renaming using CMD.
+Created hardware and software comparison documentation.
+
+DAY 4 - COMMAND-LINE AND FILE NAVIGATION
+Practised directory navigation and folder creation.
+Learned file copying, moving and searching.
+Created a CMD commands reference document.
+
+DAY 5 - PROJECT DOCUMENTATION
+Prepared the weekly project log and baseline results.
+
+LEARNING OUTCOME:
+Improved my understanding of computer hardware,
+software, operating systems, file management,
+command-line operations and basic cybersecurity.

@@ -1,0 +1,16 @@
+HARDWARE VS SOFTWARE
+
+HARDWARE:
+1. Hardware refers to the physical components of a computer.
+2. Hardware can be physically touched.
+3. Examples: Keyboard, mouse, monitor, CPU and RAM.
+4. Hardware requires software to perform useful tasks.
+
+SOFTWARE:
+1. Software is a collection of programs and instructions.
+2. Software cannot be physically touched.
+3. Examples: Windows, Linux, Python and MS Word.
+4. Software controls and operates computer hardware.
+
+CONCLUSION:
+Hardware and software work together to make a computer function.

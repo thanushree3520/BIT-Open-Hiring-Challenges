@@ -1,0 +1,12 @@
+LAB SAFETY AND CYBERSECURITY RULES
+
+1. Do not download software from unknown websites.
+2. Keep antivirus software updated.
+3. Never share passwords or OTPs.
+4. Avoid connecting unknown USB devices.
+5. Handle electronic components carefully.
+6. Disconnect power before changing hardware connections.
+7. Use proper tools while handling electronic components.
+8. Keep the workspace clean and organized.
+9. Do not open suspicious email attachments.
+10. Back up important project files regularly.

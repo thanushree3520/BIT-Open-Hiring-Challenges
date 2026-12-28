@@ -1,0 +1,51 @@
+Challenge: Ideathon 2026 – Cisco
+Week: 1 | Day: 1
+Question 1: What is the difference between hardware and software?
+Answer:
+- Hardware refers to the physical components of a computer that we can touch.
+- Software refers to the programs and instructions that run on a computer.
+Examples:
+- Hardware: Keyboard, monitor, CPU.
+- Software: Windows, Python, MS Word.
+Question 2: What is an operating system? Give two examples.
+Answer:
+
+An operating system (OS) is system software that manages computer hardware and software resources and allows users to interact with the computer.
+
+Examples: Windows and Linux.
+Question 3: What is the purpose of RAM in a computer?
+Answer:
+
+RAM (Random Access Memory) temporarily stores data and instructions that the CPU is currently using. It helps the computer run programs quickly. Its contents are lost when power is turned off.
+Question 4: What is IoT? Give one real-world example.
+Answer:
+
+IoT (Internet of Things) is a network of physical devices connected to the internet that collect and exchange data.
+
+Example: A smart home temperature sensor that sends room temperature readings to a mobile application.
+Question 5: What is the difference between LAN and WAN?
+Answer:
+- LAN (Local Area Network) connects devices within a small geographical area, such as a home, office or college.
+- WAN (Wide Area Network) connects devices across large geographical areas.
+Example: A college computer laboratory network is a LAN. The Internet is a WAN.
+Question 6: What is cybersecurity?
+Answer:
+
+Cybersecurity is the practice of protecting computers, networks, applications and data from cyberattacks, unauthorized access and damage.
+Question 7: What is phishing, and how can you identify it?
+Answer:
+
+Phishing is a cyberattack in which attackers use fake emails, messages or websites to steal sensitive information.
+
+We can identify phishing by checking:
+1. Unknown senders.
+2. Suspicious links.
+3. Urgent or threatening messages.
+4. Requests for passwords or OTPs.
+5. Spelling and grammar mistakes.
+Question 8: What is the purpose of a command-line interface?
+Answer:
+
+A Command-Line Interface (CLI) allows users to interact with a computer by typing commands instead of using graphical buttons and menus.
+
+Example: Windows Command Prompt and PowerShell.

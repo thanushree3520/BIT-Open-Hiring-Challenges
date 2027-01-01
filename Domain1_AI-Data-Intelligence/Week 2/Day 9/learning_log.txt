@@ -1,0 +1,15 @@
+WEEK 2 - DAY 9
+DOMAIN 1 - AI & DATA INTELLIGENCE
+
+Topics Learned:
+1. Introduction to data cleaning.
+2. Identifying missing values.
+3. Handling missing values.
+4. Removing duplicate records.
+5. Removing unnecessary spaces.
+6. Standardizing text data.
+7. Saving cleaned data into a CSV file.
+
+Learning Outcome:
+I learned how to identify and clean incorrect,
+missing and duplicate data using Python.

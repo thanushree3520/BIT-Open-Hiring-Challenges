@@ -1,0 +1,23 @@
+DOMAIN 1 - AI AND DATA INTELLIGENCE
+WEEK 2 - DAY 7 LEARNING LOG
+
+TOPICS LEARNED:
+1. Python functions
+2. Function arguments and return values
+3. Reusable Python modules
+4. Importing functions from another file
+5. Cleaning student records
+6. Transforming data using functions
+
+PRACTICAL ACTIVITIES:
+1. Created functions to clean student names.
+2. Standardized department names.
+3. Converted marks into integers.
+4. Calculated average marks.
+5. Found highest and lowest marks.
+6. Created and imported a reusable module.
+
+LEARNING OUTCOME:
+Understood how functions simplify programming
+and help clean and transform sample records.
+Learned how to reuse functions across Python files.

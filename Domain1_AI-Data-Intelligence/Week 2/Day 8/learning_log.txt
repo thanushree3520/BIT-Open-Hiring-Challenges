@@ -1,0 +1,16 @@
+WEEK 2 - DAY 8
+DOMAIN 1 - AI & DATA INTELLIGENCE
+
+Topics Learned:
+1. Introduction to CSV files.
+2. Reading CSV files using Python.
+3. Using csv.reader().
+4. Using csv.DictReader().
+5. Analysing student datasets.
+6. Finding total records.
+7. Finding highest and lowest marks.
+8. Calculating average marks.
+
+Learning Outcome:
+I learned how to read CSV files and analyse
+structured student data using Python.

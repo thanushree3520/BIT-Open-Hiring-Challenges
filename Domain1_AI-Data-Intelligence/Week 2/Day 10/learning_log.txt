@@ -1,0 +1,14 @@
+WEEK 2 - DAY 10
+DOMAIN 1 - AI & DATA INTELLIGENCE
+
+Topics Learned:
+1. Student dataset analysis.
+2. Calculating average, highest and lowest marks.
+3. Filtering student records.
+4. Department-wise data analysis.
+5. Introduction to Matplotlib.
+6. Creating bar charts using Python.
+
+Learning Outcome:
+I learned how to analyse student datasets
+and visualize data using Python.

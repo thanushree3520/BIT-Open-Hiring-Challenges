@@ -1,0 +1,24 @@
+DOMAIN 1 - AI AND DATA INTELLIGENCE
+WEEK 2 - DAY 6 LEARNING LOG
+
+TOPICS LEARNED:
+1. Lists in Python
+2. Tuples in Python
+3. Dictionaries in Python
+4. Adding and removing list elements
+5. Updating dictionary values
+6. Accessing collection elements
+7. Processing a small student dataset
+
+PRACTICAL ACTIVITIES:
+1. Created student lists.
+2. Stored marks using tuples.
+3. Created student records using dictionaries.
+4. Updated and accessed collection values.
+5. Calculated average marks.
+6. Identified students scoring above 75.
+
+LEARNING OUTCOME:
+Understood how Python collections store and
+organize data. Practised processing a small
+dataset using lists, tuples and dictionaries.
